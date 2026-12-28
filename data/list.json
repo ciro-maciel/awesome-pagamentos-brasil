@@ -310,6 +310,16 @@
                     "added": "2026-11-10"
                 },
                 {
+                    "name": "Capibr",
+                    "url": "https://github.com/capibr/br",
+                    "description": "Confere a linha digitável e o código de barras do boleto, converte um no outro e informa banco, vencimento e valor, em TypeScript, PHP, Python e Java.",
+                    "tags": [
+                        "codigo-aberto",
+                        "gratis"
+                    ],
+                    "added": "2026-12-28"
+                },
+                {
                     "name": "laravel-boleto",
                     "url": "https://github.com/eduardokum/laravel-boleto",
                     "description": "Boletos, remessas e retornos em PHP, para vários bancos.",
